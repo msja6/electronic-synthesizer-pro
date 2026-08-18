@@ -1,0 +1,19 @@
+# 电子合成器依赖库
+# Python 3.10+ / Windows 11
+#
+# 必需依赖 (必需):
+numpy>=1.21.0
+matplotlib>=3.5.0
+
+# 滤波器支持 (推荐):
+scipy>=1.7.0
+
+# MP3 导出 (任选其一):
+# 方法1: lameenc (推荐, 纯Python封装, 无需外部依赖)
+lameenc>=1.2.0
+
+# 方法2: pydub + ffmpeg (需要额外安装 ffmpeg)
+# pydub>=0.25.1
+
+# 音频播放 (可选):
+sounddevice>=0.4.4
